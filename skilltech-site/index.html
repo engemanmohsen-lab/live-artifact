@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkillTech Arabia — البرامج وعروض 2027</title>
+<meta name="claude:search" content="الموقع العربي لبرامج SkillTech Arabia التدريبية في الذكاء الاصطناعي مع بانر عروض آخر السنة وبداية 2027. يعرض أربع برامج بالأسعار والمحتوى والفئة المستهدفة وزرار واتساب لكل برنامج، وجدول مقارنة وأسئلة شائعة. تصميم أزرق كحلي بخلفيات متدرجة واتجاه من اليمين للشمال.">
+<link rel="icon" href="img/logo-mark.png">
+<style>
+/* VOICE: confident Egyptian-Arabic sales page, warm but precise — prices and outlines are the substance.
+   IDEA: a year-end ticket counter — each offer is a printed price ticket with the old price punched out.
+   PICTURE: the banner's oversized "2027" with two tilted offer tickets pinned over it.
+   COLOUR and TYPE: SkillTech navy #0a1f6b dominant, electric blue support, cyan accent; Cairo for Arabic, Inter/Montserrat for Latin.
+   LAYOUT: sticky nav → full-bleed offer banner → program cards (outline inside) → comparison table → FAQ → contact band → footer. */
+@font-face{font-family:"Montserrat";src:url(fonts/Montserrat-latin.woff2) format("woff2");font-weight:500 800;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/Inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Cairo";src:url(fonts/Cairo-arabic.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+:root{color-scheme:light dark;
+  --navy:#0a1f6b;--blue:#0066ff;--cyan:#00c6ff;--purple:#7a00ff;--wa:#0b7a3e;--hot:#e0115f;
+  --bg:light-dark(#f3f6fb,#060f33);--card:light-dark(#ffffff,#0d1a4d);--ink:light-dark(#1e2a44,#e8ecff);
+  --head:light-dark(#0a1f6b,#ffffff);--muted:light-dark(#4a5578,#b7c2ea);--line:light-dark(#d9e2f0,#22306a);
+  --soft:light-dark(#e6eeff,#16245e);
+  --grad:linear-gradient(135deg,#0a1f6b 0%,#0066ff 70%,#00c6ff 130%);
+  --spark:linear-gradient(135deg,#0066ff 0%,#7a00ff 100%);
+  --font:"Cairo","Inter",system-ui,sans-serif;--display:"Cairo","Montserrat",system-ui,sans-serif;
+  --sh:0 8px 24px -12px rgba(10,31,107,.3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--font);overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+a{color:inherit}img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--display);color:var(--head);line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+h3{font-size:21px;font-weight:800}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(40px,6vw,80px)}
+.head{display:grid;gap:8px;margin-bottom:28px;max-width:760px}
+.kick{font-weight:800;color:var(--purple);font-size:15px}
+:root[data-theme=dark] .kick{color:#b48cff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .kick{color:#b48cff}}
+.muted{color:var(--muted)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.en{font-family:"Inter","Montserrat",sans-serif}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px/1 "Montserrat",sans-serif;flex:none;direction:ltr}
+.brand img{width:38px;height:auto}
+.brand b{color:var(--head)}.brand i{font-style:normal;color:var(--purple)}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;margin-inline-start:auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;color:var(--muted);white-space:nowrap}
+.nav ul a:hover{background:var(--soft);color:var(--head)}
+.nav .cta{flex:none;background:var(--wa);color:#fff;text-decoration:none;font-weight:800;padding:9px 18px;border-radius:999px;font-size:15px}
+@media (max-width:860px){.nav .cta{display:none}.brand span{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:800 16px/1 var(--font);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.light{background:#fff;color:var(--navy)}
+.btn.ghost{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* banner */
+.banner{background:var(--grad);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.banner::before{content:"";position:absolute;z-index:-1;width:520px;height:520px;border-radius:50%;background:var(--cyan);filter:blur(80px);opacity:.45;inset-inline-start:-160px;top:-200px}
+.banner::after{content:"";position:absolute;z-index:-1;width:440px;height:440px;border-radius:50%;background:var(--purple);filter:blur(80px);opacity:.4;inset-inline-end:-120px;bottom:-220px}
+.banner .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:clamp(40px,6vw,84px)}
+.banner h1{color:#fff;font-size:clamp(36px,5.4vw,60px);font-weight:800;line-height:1.15;margin:10px 0 16px}
+.banner h1 em{font-style:normal;color:var(--cyan)}
+.banner p{color:#dde4ff;font-size:19px;margin:0;max-width:52ch}
+.tagline{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:800;font-size:15px}
+.tagline i{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 var(--cyan);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(0,198,255,0)}100%{box-shadow:0 0 0 0 rgba(0,198,255,0)}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stage{position:relative;min-height:420px;display:grid;place-items:center}
+.year{position:absolute;inset:0;display:grid;place-items:center;font:800 clamp(120px,17vw,230px)/1 "Montserrat",sans-serif;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.35);letter-spacing:-.03em;direction:ltr;user-select:none}
+.tickets{position:relative;display:grid;gap:18px;width:min(100%,400px)}
+.ticket{background:#fff;color:var(--navy);border-radius:18px;padding:18px 22px;box-shadow:0 26px 50px -20px rgba(0,0,0,.55);position:relative;display:grid;gap:4px;text-decoration:none;transition:transform .25s}
+.ticket:nth-child(1){transform:rotate(-2.5deg)}
+.ticket:nth-child(2){transform:rotate(2deg);margin-inline-start:28px}
+.ticket:hover{transform:rotate(0) translateY(-4px)}
+.ticket::before,.ticket::after{content:"";position:absolute;width:22px;height:22px;border-radius:50%;background:#0a3cc4;top:50%;translate:0 -50%}
+.ticket::before{inset-inline-start:-11px}.ticket::after{inset-inline-end:-11px}
+.ticket small{font-weight:800;color:var(--purple);font-size:14px}
+.ticket b{font-size:19px;line-height:1.35}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;white-space:nowrap}
+.price s{color:#7a86a8;font-weight:700;font-size:17px;text-decoration-thickness:2px;text-decoration-color:var(--hot)}
+.price strong{font:800 30px/1.1 var(--display);color:var(--navy)}
+.price strong span{font-size:16px;font-weight:800}
+.save{background:var(--hot);color:#fff;font-weight:800;font-size:13px;padding:2px 10px;border-radius:999px}
+@media (max-width:860px){.banner .wrap{grid-template-columns:1fr}.stage{min-height:340px}}
+
+/* strip */
+.strip{background:var(--navy);color:#fff}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;padding-block:14px;font-weight:700;font-size:15px}
+.strip span::before{content:"✓";color:var(--cyan);margin-inline-end:8px}
+
+/* programs */
+.progs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.prog{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sh)}
+.prog .top{padding:22px 24px;color:#fff;display:grid;gap:8px;position:relative;overflow:hidden}
+.prog .top::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:var(--cyan);filter:blur(50px);opacity:.4;inset-inline-start:-50px;top:-70px}
+.prog .top h3{color:#fff;font-size:23px;position:relative}
+.prog .top .meta{display:flex;flex-wrap:wrap;gap:8px;position:relative}
+.prog .top .meta span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:3px 12px;border-radius:999px;font-size:14px;font-weight:700}
+.t1{background:var(--grad)}.t2{background:var(--spark)}.t3{background:var(--navy)}.t4{background:linear-gradient(135deg,#0a1f6b,#7a00ff)}
+.prog .in{padding:20px 24px;display:grid;gap:14px;flex:1;align-content:start}
+.prog h4{margin:0;font-size:15px;color:var(--purple);font-weight:800}
+:root[data-theme=dark] .prog h4{color:#b48cff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .prog h4{color:#b48cff}}
+.prog p{margin:0}
+.prog ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.prog li{padding-inline-start:26px;position:relative}
+.prog li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:14px;height:14px;border-radius:5px;background:var(--spark)}
+.prog .foot{padding:18px 24px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--soft) 55%,transparent)}
+.prog .foot .price strong{color:var(--head)}
+.opts{display:grid;gap:4px}
+.opts small{font-weight:700;color:var(--muted);font-size:14px}
+.flag{position:absolute;top:16px;inset-inline-end:16px;background:var(--hot);color:#fff;font-weight:800;font-size:13px;padding:3px 12px;border-radius:999px;z-index:1}
+@media (max-width:900px){.progs{grid-template-columns:1fr}}
+
+/* compare */
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{padding:14px 16px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--navy);color:#fff;font-weight:800}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{font-weight:800;color:var(--head)}
+td .price s{font-size:14px}td .price strong{font-size:18px}
+@media(max-width:700px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding:12px 14px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--muted);font-weight:700}}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;transition:border-color .2s}
+.faq details[open]{border-color:var(--blue);box-shadow:var(--sh)}
+.faq summary{list-style:none;cursor:pointer;padding:16px 20px;display:flex;gap:14px;align-items:center;justify-content:space-between;font-weight:800;color:var(--head);font-size:17.5px;min-height:56px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:20px;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 20px 18px;color:var(--ink)}
+.faq .a p{margin:0 0 8px}
+.faq .a a{color:var(--blue);font-weight:800}
+.faqtools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.faqtools input{font:16px var(--font);min-height:46px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);flex:1 1 260px;max-width:520px}
+.faqtools button{font:800 15px var(--font);min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--head);cursor:pointer}
+.empty{padding:18px;border-radius:16px;border:1px dashed var(--line);color:var(--muted)}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.contact::after{content:"";position:absolute;z-index:-1;width:30rem;height:30rem;border-radius:50%;background:radial-gradient(circle,var(--blue),transparent 65%);opacity:.6;filter:blur(40px);inset-inline-start:-8rem;top:-10rem}
+.contact h2{color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center}
+.clist{display:grid;gap:10px}
+.crow{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 16px;font-weight:700;text-decoration:none}
+.crow .v{direction:ltr;unicode-bidi:isolate}
+.wa-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.wa-list a{background:#fff;color:var(--navy);border-radius:14px;padding:12px 14px;text-decoration:none;font-weight:800;font-size:15px;display:flex;gap:10px;align-items:center}
+.wa-list a svg{width:20px;height:20px;color:var(--wa);flex:none}
+@media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+@media (max-width:480px){.wa-list{grid-template-columns:1fr}}
+footer{padding-block:26px;text-align:center;color:var(--muted);font-size:15px}
+footer .brand{display:inline-flex;font-size:15px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></symbol></svg>
+
+<nav class="nav" aria-label="أقسام الصفحة">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo-mark.png" alt=""><span><b>SkillTech</b> <i>Arabia</i></span></a>
+    <ul>
+      <li><a href="#offers">العروض</a></li>
+      <li><a href="#programs">البرامج</a></li>
+      <li><a href="#compare">قارن</a></li>
+      <li><a href="#faq">الأسئلة الشائعة</a></li>
+      <li><a href="#contact">تواصل معانا</a></li>
+    </ul>
+    <a class="cta" href="https://wa.me/201002836415" target="_blank" rel="noopener">كلمنا واتساب</a>
+  </div>
+</nav>
+
+<header class="banner" id="top">
+  <div class="wrap" id="offers">
+    <div>
+      <span class="tagline"><i></i>عروض آخر السنة وبداية 2027</span>
+      <h1>ابدأ <em>2027</em> وانت بتشغّل الـ AI في شغلك، مش بس بتجرّبه</h1>
+      <p>خصومات حقيقية على برامج SkillTech Arabia لآخر السنة وبداية السنة الجديدة. اختار البرنامج اللي يناسبك، وابعتلنا على واتساب نحجزلك مكانك.</p>
+      <div class="btns">
+        <a class="btn light" href="#programs">شوف البرامج والأسعار</a>
+        <a class="btn ghost" href="#faq">الأسئلة الشائعة</a>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="year" aria-hidden="true">2027</div>
+      <div class="tickets">
+        <a class="ticket" href="https://wa.me/201002836415?text=AI" target="_blank" rel="noopener">
+          <small>عرض آخر السنة · Live على Zoom</small>
+          <b>ورشة العناية المركزة لإتقان الـ AI</b>
+          <span class="price"><s aria-label="السعر الأصلي 9,500 جنيه">9,500</s><strong>7,500 <span>جنيه</span></strong><span class="save">وفّر 2,000</span></span>
+        </a>
+        <a class="ticket" href="https://wa.me/201002836415?text=Claude" target="_blank" rel="noopener">
+          <small>عرض آخر السنة · 5 Sessions مكثفة</small>
+          <b>برنامج Claude for Business</b>
+          <span class="price"><s aria-label="السعر الأصلي 15,000 جنيه">15,000</s><strong>12,000 <span>جنيه</span></strong><span class="save">وفّر 3,000</span></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip"><div class="wrap"><span>تدريب عملي بالكامل</span><span>كل متدرب بيطلع بشغل حقيقي</span><span>أونلاين على Zoom</span><span>حجز سريع على واتساب</span></div></div>
+
+<section class="band" id="programs">
+  <div class="wrap">
+    <div class="head"><div class="kick">البرامج</div><h2>أربع برامج، لكل واحد جمهوره وهدفه</h2><p class="muted">كل برنامج مكتوب معاه هو لمين، هتتعلم فيه إيه، وسعره. زرار الواتساب بيفتح رسالة جاهزة باسم البرنامج.</p></div>
+    <div class="progs">
+
+      <article class="prog">
+        <div class="top t1"><span class="flag">عرض</span><h3>ورشة العناية المركزة لإتقان الـ AI</h3><div class="meta"><span>أونلاين</span><span>4 محاضرات Live على Zoom</span><span>متاحة Recorded كمان</span></div></div>
+        <div class="in">
+          <h4>لمين؟</h4>
+          <p>مفتوحة لأي Career. لو بتستخدم الـ AI كـ Chat وبس، أو تايه بين الموديلات، أو عندك معلومات كتير ومش عارف تحوّلها لشغل خلصان، الورشة دي معمولة عشانك.</p>
+          <h4>هتتعلم إيه؟</h4>
+          <ul>
+            <li>أساسيات الـ Prompts والـ Context Engineering</li>
+            <li>الشغل بموديلات مختلفة وإزاي تختار المناسب لشغلك</li>
+            <li>تخصيص الـ Projects والـ Artifacts</li>
+            <li>بناء Skills شخصية للمهام المتكررة</li>
+            <li>الـ Integration بين الأدوات</li>
+            <li>بناء Smart Workflows والـ Automation للـ Tasks والـ Processes</li>
+          </ul>
+        </div>
+        <div class="foot">
+          <div class="opts">
+            <small>النسخة الـ Live على Zoom</small>
+            <span class="price"><s aria-label="السعر الأصلي 9,500 جنيه">9,500</s><strong>7,500 <span>جنيه</span></strong></span>
+            <small>النسخة الـ Recorded: 6,500 جنيه</small>
+          </div>
+          <a class="btn wa" href="https://wa.me/201002836415?text=AI" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>احجز على واتساب</a>
+        </div>
+      </article>
+
+      <article class="prog">
+        <div class="top t2"><span class="flag">عرض</span><h3>برنامج Claude for Business</h3><div class="meta"><span>أونلاين</span><span>5 Sessions مكثفة ورا بعض</span><span>من غير برمجة</span></div></div>
+        <div class="in">
+          <h4>لمين؟</h4>
+          <p>للموظفين في أي شركة: الـ HR والـ Sales والـ Marketing والـ Operations والـ Logistics والـ Supply Chain والـ Finance والـ Customer Service. مش محتاج أي خلفية برمجة.</p>
+          <p class="muted">هتشتغل بمنظومة Claude كاملة على مستوى شغلك اليومي كموظف، وفيه Session واحدة بس عن Claude Code.</p>
+          <h4>هتتعلم إيه؟</h4>
+          <ul>
+            <li>منظومة الـ Claude Ecosystem وإزاي أدواتها بتشتغل مع بعض</li>
+            <li>الـ Claude Chat والـ Projects والـ Artifacts</li>
+            <li>الـ Skills والـ Plugins</li>
+            <li>الـ Connectors وربط Claude بأدوات شغلك</li>
+            <li>أداة Claude in Chrome</li>
+            <li>أساسيات Claude Code</li>
+            <li>بناء Workflow Automation لشغلك</li>
+          </ul>
+        </div>
+        <div class="foot">
+          <div class="opts">
+            <small>سعر العرض</small>
+            <span class="price"><s aria-label="السعر الأصلي 15,000 جنيه">15,000</s><strong>12,000 <span>جنيه</span></strong></span>
+          </div>
+          <a class="btn wa" href="https://wa.me/201002836415?text=Claude" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>احجز على واتساب</a>
+        </div>
+      </article>
+
+      <article class="prog">
+        <div class="top t3"><h3>برنامج Claude Stack + Business Automation</h3><div class="meta"><span>كل الـ Sessions أونلاين</span><span>آخر Session حضوري في المهندسين</span></div></div>
+        <div class="in">
+          <h4>لمين؟</h4>
+          <p>للـ Founders والـ CEOs والقيادات الـ C-Level ومديري الإدارات وأصحاب الشركات.</p>
+          <p class="muted">بدل ما تشتري أنظمة جاهزة أو تستنى فريق Development، هتبني أنظمة شركتك الداخلية بنفسك بـ Claude. وآخر Session بتبقى حضوري في مقرنا بالمهندسين: «Business Automation Lab».</p>
+          <h4>هتتعلم إيه؟</h4>
+          <ul>
+            <li>منظومة الـ Claude Ecosystem كاملة وتحديد Use Cases شركتك</li>
+            <li>الـ Claude Chat والـ Projects وبناء Company Brain</li>
+            <li>الـ Skills والـ Connectors والـ Plugins على مستوى الفريق</li>
+            <li>أداة Claude Design</li>
+            <li>أداة Claude in Chrome</li>
+            <li>بناء أنظمة ERP وCRM وDashboards ومواقع وتطبيقات بـ Claude Code</li>
+            <li>ربط الأنظمة بـ Hosting حقيقي وبوابات دفع</li>
+            <li>الـ Business Automation للـ Tasks والـ Processes والـ Workflows</li>
+          </ul>
+        </div>
+        <div class="foot">
+          <div class="opts"><small>سعر البرنامج</small><span class="price"><strong>22,000 <span>جنيه</span></strong></span></div>
+          <a class="btn wa" href="https://wa.me/201002836415?text=Stack" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>احجز على واتساب</a>
+        </div>
+      </article>
+
+      <article class="prog">
+        <div class="top t4"><h3>دبلومة Digital Marketing &amp; Media Buying</h3><div class="meta"><span>نسخة Recorded</span><span>بالسرعة اللي تناسبك</span></div></div>
+        <div class="in">
+          <h4>لمين؟</h4>
+          <p>لفرق التسويق، ولأصحاب البيزنس اللي بيعملوا إعلاناتهم بنفسهم، ولأي حد عايز يشتغل Media Buyer فري لانسر.</p>
+          <h4>هتتعلم إيه؟</h4>
+          <ul>
+            <li>أساسيات التسويق والـ Persona والـ Funnel</li>
+            <li>الـ Brand والـ Content Strategy والـ Content Calendar</li>
+            <li>صناعة المحتوى بالـ AI</li>
+            <li>إدارة المنصات بشكل Organic</li>
+            <li>إعلانات Meta وأساسيات TikTok Ads وGoogle Ads</li>
+            <li>الميزانية والـ A/B Testing والـ Retargeting والـ Scaling</li>
+            <li>قراءة الأرقام والـ KPIs وكتابة التقارير</li>
+            <li>مشروع نهائي: خطة حملة كاملة</li>
+          </ul>
+        </div>
+        <div class="foot">
+          <div class="opts"><small>سعر الدبلومة</small><span class="price"><strong>7,500 <span>جنيه</span></strong></span></div>
+          <a class="btn wa" href="https://wa.me/201002836415?text=Marketing" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>احجز على واتساب</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="band" id="compare" style="background:var(--card)">
+  <div class="wrap">
+    <div class="head"><div class="kick">قارن بسرعة</div><h2>أنهي برنامج يناسبك؟</h2></div>
+    <div class="tbl">
+      <table class="stack">
+        <thead><tr><th>البرنامج</th><th>مناسب لـ</th><th>الشكل</th><th>السعر</th></tr></thead>
+        <tbody>
+          <tr><td>ورشة العناية المركزة</td><td>أي حد عايز يحترف استخدام الـ AI في شغله</td><td>4 محاضرات Live على Zoom، أو Recorded</td><td><span class="price"><s>9,500</s><strong>7,500</strong></span> جنيه للـ Live<br>و6,500 جنيه للـ Recorded</td></tr>
+          <tr><td>برنامج Claude for Business</td><td>موظفين الشركات في كل الإدارات</td><td>5 Sessions مكثفة ورا بعض، أونلاين</td><td><span class="price"><s>15,000</s><strong>12,000</strong></span> جنيه</td></tr>
+          <tr><td>برنامج Claude Stack + Business Automation</td><td>أصحاب الشركات والقيادات والمديرين</td><td>كل الـ Sessions أونلاين، وآخر Session حضوري في المهندسين</td><td><span class="price"><strong>22,000</strong></span> جنيه</td></tr>
+          <tr><td>دبلومة Digital Marketing &amp; Media Buying</td><td>المسوقين وأصحاب البيزنس والـ Media Buyers الجداد</td><td>نسخة Recorded بالسرعة اللي تناسبك</td><td><span class="price"><strong>7,500</strong></span> جنيه</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="head"><div class="kick">الأسئلة الشائعة</div><h2>أسئلة بتتسأل كتير</h2><p class="muted">مش لاقي إجابتك؟ ابعتلنا على واتساب وهنرد عليك.</p></div>
+    <div class="faqtools">
+      <label for="q" class="muted" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">ابحث في الأسئلة</label>
+      <input id="q" type="search" placeholder="ابحث في الأسئلة… مثلاً: السعر، برمجة، الدفع">
+      <button type="button" id="openAll">افتح الكل</button>
+    </div>
+    <div class="faq" id="faqList">
+      <details><summary>أنا لسه مبتدئ، أبدأ بأنهي برنامج؟</summary><div class="a"><p>لو بتستخدم الـ AI كـ Chat وبس وعايز تنقل لمستوى إنك تطلع شغل خلصان، ابدأ بورشة العناية المركزة لإتقان الـ AI. لو انت موظف في شركة وعايز تشتغل بأدوات Claude في شغلك اليومي، يبقى برنامج Claude for Business. ولو انت صاحب شركة أو مدير وعايز تبني أنظمة لشركتك، يبقى برنامج Claude Stack + Business Automation.</p></div></details>
+      <details><summary>إيه الفرق بين Claude for Business وClaude Stack + Business Automation؟</summary><div class="a"><p>برنامج Claude for Business معمول للموظف: إزاي يستخدم منظومة Claude في شغله اليومي، وفيه Session واحدة بس عن Claude Code.</p><p>برنامج Claude Stack + Business Automation معمول للقيادات وأصحاب الشركات: بناء أنظمة الشركة الداخلية زي ERP وCRM وDashboards ومواقع وتطبيقات، وربطها بـ Hosting حقيقي وبوابات دفع، وآخر Session حضوري في المهندسين.</p></div></details>
+      <details><summary>محتاج أعرف برمجة؟</summary><div class="a"><p>لأ. ورشة العناية المركزة وبرنامج Claude for Business مش محتاجين أي خلفية برمجة خالص. وبرنامج Claude Stack + Business Automation معمول لأصحاب القرار مش للمبرمجين، والفكرة كلها إنك تبني أنظمتك بـ Claude من غير ما تستنى فريق Development.</p></div></details>
+      <details><summary>إيه الفرق بين الـ Live والـ Recorded في ورشة العناية المركزة؟</summary><div class="a"><p>النسخة الـ Live عبارة عن 4 محاضرات مباشرة على Zoom، بتتفاعل فيها وتسأل وتطبّق وقتها، وسعرها في العرض 7,500 جنيه بدل 9,500. النسخة الـ Recorded نفس المحتوى متسجّل، تتفرج عليه في الوقت اللي يناسبك، وسعرها 6,500 جنيه.</p></div></details>
+      <details><summary>العروض على أنهي برامج؟</summary><div class="a"><p>عروض آخر السنة وبداية 2027 حالياً على ورشة العناية المركزة (الـ Live بـ 7,500 بدل 9,500) وبرنامج Claude for Business (بـ 12,000 بدل 15,000). برنامج Claude Stack + Business Automation بـ 22,000 جنيه، والدبلومة بـ 7,500 جنيه.</p></div></details>
+      <details><summary>البرامج أونلاين ولا حضوري؟</summary><div class="a"><p>كل البرامج أونلاين. ورشة العناية المركزة Live على Zoom أو Recorded، وبرنامج Claude for Business أونلاين، والدبلومة Recorded. الاستثناء الوحيد إن آخر Session في برنامج Claude Stack + Business Automation بتبقى حضوري في مقرنا بالمهندسين.</p></div></details>
+      <details><summary>المواعيد إمتى؟</summary><div class="a"><p>ابعتلنا على واتساب وهنبلغك بمواعيد أقرب دفعة للبرنامج اللي يهمك. الدبلومة Recorded فتقدر تبدأها في أي وقت.</p></div></details>
+      <details><summary>أحجز وأدفع إزاي؟</summary><div class="a"><p>دوس على زرار الواتساب تحت البرنامج اللي اخترته، هتلاقي رسالة جاهزة باسمه. ابعتها، وفريقنا هيرد عليك بالتفاصيل وطرق الدفع.</p></div></details>
+      <details><summary>ينفع البرنامج يتعمل لفريق شركتي؟</summary><div class="a"><p>أيوه. بنقدّم تدريب للشركات مبني على المهام الحقيقية اللي فريقك بيعملها. كلمنا على واتساب ونتفق على التفاصيل.</p></div></details>
+      <details><summary>رقم الواتساب إيه؟</summary><div class="a"><p>الرقم <span dir="ltr">+20 100 283 6415</span>، أو <a href="https://wa.me/201002836415" target="_blank" rel="noopener">افتح المحادثة على طول</a>.</p></div></details>
+    </div>
+    <p class="empty" id="noRes" hidden>مفيش سؤال بالكلمة دي. جرّب كلمة تانية، أو <a href="https://wa.me/201002836415" target="_blank" rel="noopener">اسألنا على واتساب</a>.</p>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="kick" style="color:var(--cyan)">تواصل معانا</div>
+      <h2>جاهز تبدأ 2027 صح؟</h2>
+      <p style="color:#dde4ff;max-width:48ch">اختار البرنامج وابعتلنا الرسالة الجاهزة، وهنرد عليك بكل التفاصيل.</p>
+      <div class="wa-list">
+        <a href="https://wa.me/201002836415?text=AI" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>ورشة العناية المركزة</a>
+        <a href="https://wa.me/201002836415?text=Claude" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>برنامج Claude for Business</a>
+        <a href="https://wa.me/201002836415?text=Stack" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>برنامج Claude Stack</a>
+        <a href="https://wa.me/201002836415?text=Marketing" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>دبلومة التسويق</a>
+      </div>
+    </div>
+    <div class="clist">
+      <a class="crow" href="https://wa.me/201002836415" target="_blank" rel="noopener">واتساب: <span class="v">+20 100 283 6415</span></a>
+      <a class="crow" href="mailto:eman@skilltecharabia.com">الإيميل: <span class="v">eman@skilltecharabia.com</span></a>
+      <a class="crow" href="https://www.facebook.com/SkillTechArabia" target="_blank" rel="noopener">صفحتنا على فيسبوك ↗</a>
+      <div class="crow" style="font-weight:600">المقر: 72 شارع جامعة الدول العربية، عمارة بنك القاهرة، الدور الخامس، المهندسين، الجيزة</div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 <span class="brand"><b>SkillTech</b>&nbsp;<i>Arabia</i></span> · Skills for a Smarter World</footer>
+
+<script>
+{
+  const q=document.getElementById('q'),items=[...document.querySelectorAll('#faqList details')],none=document.getElementById('noRes'),btn=document.getElementById('openAll');
+  q.addEventListener('input',()=>{const t=q.value.trim();let n=0;items.forEach(d=>{const hit=!t||d.textContent.includes(t);d.hidden=!hit;if(hit)n++;if(t&&hit)d.open=true;});none.hidden=n>0;});
+  btn.addEventListener('click',()=>{const open=!items.every(d=>d.open);items.forEach(d=>d.open=open);btn.textContent=open?'اقفل الكل':'افتح الكل';});
+}
+</script>
+</body>
+</html>
