@@ -116,6 +116,11 @@ h3{font-size:21px;font-weight:800}
 .prog ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
 .prog li{padding-inline-start:26px;position:relative}
 .prog li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:14px;height:14px;border-radius:5px;background:var(--spark)}
+.mods{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.mods li{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:2px;background:color-mix(in srgb,var(--soft) 40%,transparent)}
+.mods li::before{display:none}
+.mods b{color:var(--head);font-size:16px}
+.mods span{font-size:15px;color:var(--muted)}
 .prog .foot{padding:18px 24px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--soft) 55%,transparent)}
 .prog .foot .price strong{color:var(--head)}
 .opts{display:grid;gap:4px}
@@ -256,16 +261,14 @@ footer .brand{display:inline-flex;font-size:15px}
           <h4>لمين؟</h4>
           <p>للموظفين في أي شركة: الـ HR والـ Sales والـ Marketing والـ Operations والـ Logistics والـ Supply Chain والـ Finance والـ Customer Service. مش محتاج أي خلفية برمجة.</p>
           <p class="muted">هتشتغل بمنظومة Claude كاملة على مستوى شغلك اليومي كموظف، وفيه Session واحدة بس عن Claude Code.</p>
-          <h4>هتتعلم إيه؟</h4>
-          <ul>
-            <li>منظومة الـ Claude Ecosystem وإزاي أدواتها بتشتغل مع بعض</li>
-            <li>الـ Claude Chat والـ Projects والـ Artifacts</li>
-            <li>الـ Skills والـ Plugins</li>
-            <li>الـ Connectors وربط Claude بأدوات شغلك</li>
-            <li>أداة Claude in Chrome</li>
-            <li>أساسيات Claude Code</li>
-            <li>بناء Workflow Automation لشغلك</li>
-          </ul>
+          <h4>محتوى البرنامج سيشن بسيشن</h4>
+          <ol class="mods">
+            <li><b>السيشن 1: منظومة Claude وأساسيات Claude Chat</b><span>خريطة الـ Claude Ecosystem وإمتى تستخدم كل أداة، وكتابة Prompts بـ Context صح، وتنظيم شغلك في Projects.</span></li>
+            <li><b>السيشن 2: الـ Artifacts والـ Skills</b><span>تحويل شغلك لـ Artifacts جاهزة زي التقارير والـ Dashboards والأدوات الصغيرة، وبناء Skills للمهام اللي بتتكرر.</span></li>
+            <li><b>السيشن 3: أداة Claude Cowork والـ Workflows</b><span>تفويض المهام لـ Claude Cowork، وتصميم Workflows بتخلّص شغلك اليومي من أوله لآخره.</span></li>
+            <li><b>السيشن 4: أداة Claude Design والـ Extensions</b><span>تصميم عروض وبوستات وواجهات بـ Claude Design، وربط Claude بأدوات شغلك بالـ Connectors والـ Plugins وClaude in Chrome.</span></li>
+            <li><b>السيشن 5: مبادئ Claude Code</b><span>يعني إيه Claude Code وإمتى تحتاجه، وإزاي تستخدمه في أول مشروع بسيط خطوة بخطوة.</span></li>
+          </ol>
         </div>
         <div class="foot">
           <div class="opts">
@@ -277,22 +280,21 @@ footer .brand{display:inline-flex;font-size:15px}
       </article>
 
       <article class="prog">
-        <div class="top t3"><span class="flag">عرض</span><h3>برنامج Claude Stack + Business Automation</h3><div class="meta"><span>كل الـ Sessions أونلاين</span><span>آخر Session حضوري في المهندسين</span></div></div>
+        <div class="top t3"><span class="flag">عرض</span><h3>برنامج Claude Stack + Business Automation</h3><div class="meta"><span>7 Sessions</span><span>أونلاين وآخر Session حضوري في المهندسين</span></div></div>
         <div class="in">
           <h4>لمين؟</h4>
           <p>للـ Founders والـ CEOs والقيادات الـ C-Level ومديري الإدارات وأصحاب الشركات.</p>
           <p class="muted">بدل ما تشتري أنظمة جاهزة أو تستنى فريق Development، هتبني أنظمة شركتك الداخلية بنفسك بـ Claude. وآخر Session بتبقى حضوري في مقرنا بالمهندسين: «Business Automation Lab».</p>
-          <h4>هتتعلم إيه؟</h4>
-          <ul>
-            <li>منظومة الـ Claude Ecosystem كاملة وتحديد Use Cases شركتك</li>
-            <li>الـ Claude Chat والـ Projects وبناء Company Brain</li>
-            <li>الـ Skills والـ Connectors والـ Plugins على مستوى الفريق</li>
-            <li>أداة Claude Design</li>
-            <li>أداة Claude in Chrome</li>
-            <li>بناء أنظمة ERP وCRM وDashboards ومواقع وتطبيقات بـ Claude Code</li>
-            <li>ربط الأنظمة بـ Hosting حقيقي وبوابات دفع</li>
-            <li>الـ Business Automation للـ Tasks والـ Processes والـ Workflows</li>
-          </ul>
+          <h4>محتوى البرنامج سيشن بسيشن</h4>
+          <ol class="mods">
+            <li><b>السيشن 1: منظومة Claude وبناء Company Brain</b><span>خريطة الـ Claude Ecosystem كاملة، وتحديد Use Cases شركتك، وبناء Company Brain بالـ Claude Chat والـ Projects.</span></li>
+            <li><b>السيشن 2: الـ Artifacts والـ Skills على مستوى الفريق</b><span>بناء Artifacts داخلية للإدارات، وSkills مشتركة بتوحّد طريقة شغل الفريق.</span></li>
+            <li><b>السيشن 3: أداة Claude Cowork والـ Workflows</b><span>تشغيل مهام الإدارات بـ Claude Cowork، وتصميم Workflows للعمليات المتكررة في الشركة.</span></li>
+            <li><b>السيشن 4: أداة Claude Design والـ Extensions</b><span>تصميم هوية وعروض وواجهات بـ Claude Design، وربط أنظمة الشركة بالـ Connectors والـ Plugins وClaude in Chrome.</span></li>
+            <li><b>السيشن 5: بناء أنظمة الشركة بـ Claude Code (الجزء الأول)</b><span>بناء أنظمة ERP وCRM وDashboards متوصلة ببيانات شركتك.</span></li>
+            <li><b>السيشن 6: بناء أنظمة الشركة بـ Claude Code (الجزء التاني)</b><span>بناء مواقع وتطبيقات، وربط الأنظمة بـ Hosting حقيقي وبوابات دفع.</span></li>
+            <li><b>السيشن 7: الـ Automation for Business</b><span>أتمتة الـ Tasks والـ Processes والـ Workflows في الشركة. السيشن دي حضوري في مقرنا بالمهندسين.</span></li>
+          </ol>
         </div>
         <div class="foot">
           <div class="opts"><small>سعر العرض</small><span class="price"><s aria-label="السعر الأصلي 25,000 جنيه">25,000</s><strong>22,000 <span>جنيه</span></strong></span></div>
@@ -336,7 +338,7 @@ footer .brand{display:inline-flex;font-size:15px}
         <tbody>
           <tr><td>ورشة العناية المركزة</td><td>أي حد عايز يحترف استخدام الـ AI في شغله</td><td>4 محاضرات Live على Zoom، أو Recorded</td><td><span class="price"><s>9,500</s><strong>7,500</strong></span> جنيه للـ Live<br>و6,500 جنيه للـ Recorded</td></tr>
           <tr><td>برنامج Claude for Business</td><td>موظفين الشركات في كل الإدارات</td><td>5 Sessions مكثفة ورا بعض، أونلاين</td><td><span class="price"><s>15,000</s><strong>12,000</strong></span> جنيه</td></tr>
-          <tr><td>برنامج Claude Stack + Business Automation</td><td>أصحاب الشركات والقيادات والمديرين</td><td>كل الـ Sessions أونلاين، وآخر Session حضوري في المهندسين</td><td><span class="price"><s>25,000</s><strong>22,000</strong></span> جنيه</td></tr>
+          <tr><td>برنامج Claude Stack + Business Automation</td><td>أصحاب الشركات والقيادات والمديرين</td><td>7 Sessions أونلاين، وآخر Session حضوري في المهندسين</td><td><span class="price"><s>25,000</s><strong>22,000</strong></span> جنيه</td></tr>
           <tr><td>دبلومة Digital Marketing &amp; Media Buying</td><td>المسوقين وأصحاب البيزنس والـ Media Buyers الجداد</td><td>نسخة Recorded بالسرعة اللي تناسبك</td><td><span class="price"><strong>7,500</strong></span> جنيه</td></tr>
         </tbody>
       </table>
